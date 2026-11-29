@@ -1,0 +1,139 @@
+// Everything you'd personalise lives here: name, copy, links and photos.
+// Photos are Unsplash IDs (the part after "photo-" in an images.unsplash.com URL).
+// To use your own images, drop them in /public and swap `unsplash(...)` for "/your-file.jpg".
+
+export const unsplash = (id: string, width = 800) =>
+  `https://images.unsplash.com/photo-${id}?w=${width}&q=80&auto=format&fit=crop`;
+
+export const site = {
+  name: "Your Name",
+  monogram: "YN",
+  tagline: "creative portfolio",
+  email: "hello@yourname.com",
+  instagram: "@yourname",
+  tiktok: "@yourname",
+  resumeUrl: "#",
+};
+
+export const nav = [
+  { href: "#about", label: "about" },
+  { href: "#work", label: "work" },
+  { href: "#projects", label: "projects" },
+  { href: "#contact", label: "contact" },
+];
+
+export const about = {
+  front: unsplash("1524504388940-b1c1722653e1", 600),
+  back: unsplash("1485968579580-b6d095142e6e", 600),
+  caption: "me, 2026",
+  paragraphs: [
+    "Hi! I'm a creative storyteller with a love for capturing beauty in the details.",
+    "My experience spans fashion, social media and event styling. I bring thoughtful visual ideas to every project and care deeply about the little details that make a brand feel alive.",
+  ],
+  signoff: "xoxo, Your Name",
+};
+
+// Apps shown in the lid of the toolkit tin (ids match components/AppIcon.tsx)
+export const toolkit = {
+  apps: ["tiktok", "instagram", "procreate", "pinterest", "canva", "capcut", "vsco", "notion"] as const,
+};
+
+export const workContent = {
+  copy: "As Social Media Manager and Lead Event Coordinator, I filmed, edited and shared content to highlight our clients' special moments and promote the brand's unique experiences.",
+  reels: [
+    unsplash("1469334031218-e382a71b716b", 500),
+    unsplash("1515372039744-b8f02a3ae446", 500),
+    unsplash("1496747611176-843222e1e57c", 500),
+  ],
+};
+
+export const scrapbook = {
+  copy: "Beyond my professional work, I create and edit personal video montages that highlight travel and lifestyle moments. This serves as a creative outlet to capture and share experiences through my visual style.",
+  video: unsplash("1509631179647-0177331693ae", 1000),
+  photos: [unsplash("1441984904996-e0b6ba687e04", 500), unsplash("1490481651871-ab68de25d43d", 500)],
+  window: { image: unsplash("1445205170230-053b83016050", 700), title: "girls night out" },
+};
+
+export const projects = {
+  magazine: {
+    label: "custom 44 pg magazine",
+    cover: unsplash("1534528741775-53994a69daeb", 600),
+    coverTitle: "Muse",
+    spread: [
+      "1539109136881-3be0616acf4b",
+      "1483985988355-763728e1935b",
+      "1566174053879-31528523f8ae",
+      "1550614000-4895a10e1bfd",
+      "1485462537746-965f33f7f6a7",
+      "1581044777550-4cfa60707c03",
+    ].map((id) => unsplash(id, 300)),
+    note: "Click here to view the full magazine.",
+    href: "#",
+  },
+  invites: {
+    label: "custom party invite + signage",
+    photo: unsplash("1515372039744-b8f02a3ae446", 400),
+  },
+  print: {
+    label: "custom couples print",
+    photos: [
+      "1517841905240-472988babdf9",
+      "1494790108377-be9c29b29330",
+      "1503342217505-b0a15ec3261c",
+      "1544005313-94ddf0286df2",
+    ].map((id) => unsplash(id, 240)),
+  },
+};
+
+export const caseStudy = {
+  group: unsplash("1550614000-4895a10e1bfd", 1000),
+  filmstrip: [
+    unsplash("1490481651871-ab68de25d43d", 300),
+    unsplash("1558769132-cb1aea458c5e", 300),
+    unsplash("1512436991641-6745cdb1723f", 300),
+    unsplash("1551232864-3f0890e580d9", 300),
+  ],
+  frames: [
+    { image: unsplash("1485462537746-965f33f7f6a7", 500), caption: "behind the scenes" },
+    { image: unsplash("1581044777550-4cfa60707c03", 500), caption: "backstage edits" },
+  ],
+  stamp: ["city", "fashion", "week"],
+  copy: "My first creative project was covering a local fashion week, where I captured looks, interviewed designers and turned it all into short-form content and an editorial recap. It taught me how to move fast, tell a story in seconds and make every frame count.",
+};
+
+export const moodboard = {
+  tv: unsplash("1531746020798-e6953c6e8e04", 600),
+  images: [
+    unsplash("1529139574466-a303027c1d8b", 500),
+    unsplash("1494790108377-be9c29b29330", 400),
+    unsplash("1502823403499-6ccfcf4fb453", 500),
+    unsplash("1525507119028-ed4c629a60a3", 400),
+    unsplash("1503342217505-b0a15ec3261c", 500),
+    unsplash("1488426862026-3ee34a7d66df", 400),
+    unsplash("1500917293891-ef795e70e1f6", 500),
+  ],
+  words: ["cherry", "velvet", "lipstick", "after dark"],
+};
+
+export const runway = {
+  title: "Spring / Summer Runway Report",
+  looks: [
+    "1515886657613-9f3515b0c78f",
+    "1506629082955-511b1aa562c8",
+    "1487222477894-8943e31ef7b2",
+    "1516762689617-e1cffcef479d",
+    "1507679799987-c73779587ccf",
+    "1520975954732-35dd22299614",
+    "1517365830460-955ce3ccd263",
+    "1475180098004-ca77a66827be",
+  ].map((id) => unsplash(id, 400)),
+};
+
+export const contact = {
+  pile: [
+    unsplash("1508214751196-bcfd4ca60f91", 300),
+    unsplash("1488161628813-04466f872be2", 300),
+    unsplash("1531746020798-e6953c6e8e04", 300),
+  ],
+  stamp: unsplash("1434389677669-e08b4cac3105", 200),
+};
