@@ -87,10 +87,10 @@ section { scroll-margin-top: 60px; }
 /* name is "written" left to right once the oval appears */
 .doily-text h1 {
   font-family: var(--script); font-weight: 400; font-size: clamp(2rem, 8vw, 5.4rem); line-height: 1.15; color: #1d1915;
-  padding: 0 .2em; clip-path: inset(0 100% 0 0); animation: write 1.8s 2.1s cubic-bezier(.6, 0, .3, 1) forwards;
+  padding: 0 .2em; clip-path: inset(-.2em 100% -.25em 0); animation: write 1.8s 2.1s cubic-bezier(.6, 0, .3, 1) forwards;
 }
 .doily-text p { font-family: var(--serif); font-size: clamp(.8rem, 2.1vw, 1.35rem); letter-spacing: .08em; margin-top: .2em; color: #3a332c; opacity: 0; animation: appear 1s 3.4s ease forwards; }
-@keyframes write { to { clip-path: inset(0 0 0 0); } }
+@keyframes write { to { clip-path: inset(-.2em 0 -.25em 0); } }
 @media (prefers-reduced-motion: reduce) {
   .lace .d, .lace .f, .lace .eyelets, .doily-text h1, .doily-text p, .doily { animation: none; opacity: 1; stroke-dashoffset: 0; clip-path: none; }
 }
