@@ -11,7 +11,7 @@ const display = Playfair_Display({ weight: ["400", "700", "900"], subsets: ["lat
 
 export const metadata: Metadata = {
   title: `${site.name} — ${site.tagline}`,
-  description: `${site.name}'s creative portfolio: editorial, fashion and social content.`,
+  description: `${site.name}'s marketing portfolio: editorial, fashion and social content.`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

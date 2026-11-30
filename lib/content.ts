@@ -6,9 +6,9 @@ export const unsplash = (id: string, width = 800) =>
   `https://images.unsplash.com/photo-${id}?w=${width}&q=80&auto=format&fit=crop`;
 
 export const site = {
-  name: "Your Name",
-  monogram: "YN",
-  tagline: "creative portfolio",
+  name: "Maya Lulu",
+  monogram: "ML",
+  tagline: "marketing portfolio",
   email: "hello@yourname.com",
   instagram: "@yourname",
   tiktok: "@yourname",
@@ -30,7 +30,7 @@ export const about = {
     "Hi! I'm a creative storyteller with a love for capturing beauty in the details.",
     "My experience spans fashion, social media and event styling. I bring thoughtful visual ideas to every project and care deeply about the little details that make a brand feel alive.",
   ],
-  signoff: "xoxo, Your Name",
+  signoff: "xoxo, Maya Lulu",
 };
 
 // Apps shown in the lid of the toolkit tin (ids match components/AppIcon.tsx)
