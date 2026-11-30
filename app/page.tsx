@@ -52,23 +52,27 @@ export default function Home() {
         {/* ============ ABOUT ============ */}
         <section id="about" className="about">
           <div className="polaroid-stack" data-reveal>
-            <span className="tab">about me</span>
+            <h2 className="tab">about me</h2>
+            <div className="photo-backing" aria-hidden="true" />
             <figure className="polaroid back">
               <Image src={about.back} alt="" width={400} height={500} />
             </figure>
+            <div className="folder-papers" aria-hidden="true">
+              <span />
+              <span />
+              <span />
+              <span />
+            </div>
+            <div className="folder-cover" aria-hidden="true" />
             <figure className="polaroid front">
-              <Image src={about.front} alt={`Portrait of ${site.name}`} width={400} height={500} />
-              <figcaption>{about.caption}</figcaption>
+              <Image src={about.front} alt="Maya Lulu taking a mirror selfie" width={1096} height={760} unoptimized />
             </figure>
-            <span className="clip" aria-hidden="true" />
           </div>
 
           <div className="note" data-reveal>
-            <span className="tape" />
-            <span className="dots" />
+            <span className="lace-tape" aria-hidden="true" />
             {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
-            <p className="sign">{about.signoff}</p>
-            <a className="sticky" href={site.resumeUrl}>TO DO:<br />click <u>here</u> for resume</a>
+            <a className="sticky" href={site.resumeUrl} target="_blank" rel="noopener">TO DO:<br />click <u>here</u> for resume</a>
           </div>
         </section>
 

@@ -12,7 +12,7 @@ export const site = {
   email: "hello@yourname.com",
   instagram: "@yourname",
   tiktok: "@yourname",
-  resumeUrl: "#",
+  resumeUrl: "/maya-lulu-resume.pdf",
   url: "https://maya-lulu-website.vercel.app",
 };
 
@@ -31,14 +31,13 @@ export const nav = [
 ];
 
 export const about = {
-  front: unsplash("1524504388940-b1c1722653e1", 600),
+  front: "/maya-about-portrait.jpg",
   back: unsplash("1485968579580-b6d095142e6e", 600),
-  caption: "me, 2026",
   paragraphs: [
-    "Hi! I'm a creative storyteller with a love for capturing beauty in the details.",
-    "My experience spans fashion, social media and event styling. I bring thoughtful visual ideas to every project and care deeply about the little details that make a brand feel alive.",
+    "Hi, I'm Maya!",
+    "I'm a sophomore at Drexel University studying business administration with an interest in marketing. I've always been drawn to fashion and I'm curious why people connect with certain brands and keep coming back to them.",
+    "From creating content at Ardent Credit Union to helping build a social media presence for the Drexel Real Estate Club and Chabad serving Drexel, I've been developing my skill set in digital marketing",
   ],
-  signoff: "xoxo, Maya Lulu",
 };
 
 // Apps shown in the lid of the toolkit tin (ids match components/AppIcon.tsx)
