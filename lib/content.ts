@@ -13,6 +13,14 @@ export const site = {
   instagram: "@yourname",
   tiktok: "@yourname",
   resumeUrl: "#",
+  url: "https://maya-lulu-website.vercel.app",
+};
+
+/** Footer credit for the studio that built the site. */
+export const credit = {
+  href: "https://www.luluwebstudio.com",
+  logo: "/images/Lulu-web-studio-clear.png",
+  alt: "Website designed and developed by Lulu Web Studio",
 };
 
 export const nav = [

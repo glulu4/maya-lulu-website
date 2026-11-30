@@ -10,6 +10,8 @@ const hand = Homemade_Apple({ weight: "400", subsets: ["latin"], variable: "--fo
 const display = Playfair_Display({ weight: ["400", "700", "900"], subsets: ["latin"], variable: "--font-display" });
 
 export const metadata: Metadata = {
+  // makes the generated opengraph-image URL absolute, which link previews require
+  metadataBase: new URL(site.url),
   title: `${site.name} — ${site.tagline}`,
   description: `${site.name}'s marketing portfolio: editorial, fashion and social content.`,
 };

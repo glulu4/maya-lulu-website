@@ -341,6 +341,10 @@ section { scroll-margin-top: 60px; }
 .flower { position: absolute; bottom: 70px; left: 47%; font-size: 4.2rem; color: var(--blush); transform: rotate(-20deg); }
 
 .footer { display: flex; justify-content: space-between; padding: 20px 32px; font-family: var(--type); font-size: .75rem; background: var(--cream); border-top: 1px solid var(--line); }
+.footer { align-items: center; }
+/* the studio mark is white artwork, so invert it for the light footer */
+.credit img { display: block; filter: invert(1); opacity: .4; transition: opacity .2s; }
+.credit:hover img { opacity: .7; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {

@@ -3,7 +3,7 @@ import Camera from "@/components/Camera";
 import Doily from "@/components/Doily";
 import Reveal from "@/components/Reveal";
 import ToolkitTin from "@/components/ToolkitTin";
-import { about, caseStudy, contact, moodboard, nav, projects, runway, scrapbook, site, toolkit, workContent } from "@/lib/content";
+import { about, caseStudy, credit, contact, moodboard, nav, projects, runway, scrapbook, site, toolkit, workContent } from "@/lib/content";
 
 /** Black band with scattered cream circles, used by the toolkit and projects sections. */
 function Dots() {
@@ -287,7 +287,9 @@ export default function Home() {
 
       <footer className="footer">
         <span>© 2026 {site.name}</span>
-        <span>made with love ♡</span>
+        <a className="credit" href={credit.href} target="_blank" rel="noopener noreferrer">
+          <Image src={credit.logo} alt={credit.alt} width={52} height={52} />
+        </a>
       </footer>
 
       <Reveal />
