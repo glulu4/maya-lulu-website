@@ -294,7 +294,7 @@ section { scroll-margin-top: 60px; }
   position: absolute;
   inset: -16px;
   z-index: -1;
-  background: #6d4f5d url("/refinance-cover.png") center / cover no-repeat;
+  background: #6d4f5d url("/refinance-cover-trimmed.png") center / cover no-repeat;
   filter: blur(12px);
 }
 .phone .phone-media video, .phone .phone-media .phone-cover { display: block; object-fit: contain; border-radius: 0; }
