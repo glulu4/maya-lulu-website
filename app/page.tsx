@@ -97,6 +97,8 @@ export default function Home() {
                 <span className="notch" />
                 {i === 0 ? (
                   <video src="/open-your.mp4" aria-label="Open Your campaign video" autoPlay muted loop playsInline />
+                ) : i === 1 ? (
+                  <Image className="phone-graphic" src="/gold-star-behavior.jpg" alt="Gold Star Behavior, Ardent edition. Six habits for saving money and building credit." width={1080} height={1350} />
                 ) : src ? (
                   <>
                     <Image src={src} alt={`Reel ${i + 1}`} width={360} height={640} />
