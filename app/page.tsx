@@ -1,3 +1,4 @@
+import HomebuyerSlideshow from "@/components/HomebuyerSlideshow";
 import Image from "next/image";
 import Camera from "@/components/Camera";
 import Doily from "@/components/Doily";
@@ -92,8 +93,8 @@ export default function Home() {
             <p>{workContent.copy}</p>
           </div>
           <div className="phones">
-            {[...workContent.reels, null].map((src, i) => (
-              <div key={src ?? "next-reel"} className="phone" data-reveal style={{ transitionDelay: `${i * 120}ms` }}>
+            {Array.from({ length: 4 }, (_, i) => (
+              <div key={i} className="phone" data-reveal style={{ transitionDelay: `${i * 120}ms` }}>
                 <span className="notch" />
                 {i === 0 ? (
                   <video src="/open-your.mp4" aria-label="Ardent Visa Platinum credit card campaign" autoPlay muted loop playsInline />
@@ -101,13 +102,8 @@ export default function Home() {
                   <Image className="phone-graphic" src="/gold-star-behavior.jpg" alt="Gold Star Behavior, Ardent edition. Six habits for saving money and building credit." width={1080} height={1350} />
                 ) : i === 2 ? (
                   <Image className="phone-cover" src="/refinance-cover.png" alt="Ask an Ardent Expert. Why refinance a car loan?" width={218} height={384} />
-                ) : src ? (
-                  <>
-                    <Image src={src} alt={`Reel ${i + 1}`} width={360} height={640} />
-                    <span className="play" aria-hidden="true">▶</span>
-                  </>
                 ) : (
-                  <div className="phone-placeholder">Coming soon</div>
+                  <HomebuyerSlideshow />
                 )}
                 <span className="phone-bar" aria-hidden="true"><i /><i /><b /><i /><i /></span>
               </div>
