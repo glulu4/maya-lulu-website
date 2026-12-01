@@ -270,7 +270,7 @@ section { scroll-margin-top: 60px; }
 .phones { display: grid; grid-template-columns: repeat(4, minmax(0, 220px)); gap: clamp(16px, 3vw, 32px); justify-content: center; align-items: start; }
 .phone { position: relative; width: 100%; aspect-ratio: 9 / 19; background: #111; border-radius: 32px; padding: 9px; box-shadow: var(--shadow); }
 .phone:nth-child(even) { margin-top: 56px; }
-.phone-slideshow { position: relative; height: 100%; overflow: hidden; border-radius: 24px; background: #efe1df; }
+.phone-slideshow { position: relative; height: 100%; overflow: hidden; border-radius: 24px; background: #f4e9e8; }
 .phone-slides { display: flex; height: 100%; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; }
 .phone-slides > img { flex: 0 0 100%; min-width: 0; object-fit: contain; border-radius: 0; scroll-snap-align: start; }
 .phone-slideshow-controls { position: absolute; inset: auto 0 44px; display: flex; align-items: center; justify-content: center; gap: 6px; }
@@ -280,7 +280,24 @@ section { scroll-margin-top: 60px; }
   .phone-slideshow { border-radius: 17px; }
   .phone-slideshow-controls { bottom: 32px; gap: 3px; }
 }
-.phone video, .phone .phone-cover { display: block; object-fit: fill; }
+.phone-media {
+  position: relative;
+  isolation: isolate;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 24px 0 36px;
+}
+.phone-media-visa { background: linear-gradient(180deg, #59404e, #775262 48%, #483540); }
+.phone-media-refinance::before {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  z-index: -1;
+  background: #6d4f5d url("/refinance-cover.png") center / cover no-repeat;
+  filter: blur(12px);
+}
+.phone .phone-media video, .phone .phone-media .phone-cover { display: block; object-fit: contain; border-radius: 0; }
 .phone .phone-graphic { display: block; object-fit: contain; }
 .phone .phone-graphic { background: #e5ecf3; }
 .phone img, .phone video { width: 100%; height: 100%; border-radius: 24px; }
@@ -469,6 +486,7 @@ section { scroll-margin-top: 60px; }
   }
   .phone { border-radius: 22px; padding: 6px; }
   .phone img, .phone video { border-radius: 17px; }
+  .phone-media { border-radius: 17px; padding-bottom: 26px; }
   .phone:nth-child(even) { margin-top: 32px; }
   .phone-bar { left: 6px; right: 6px; bottom: 6px; height: 26px; border-radius: 0 0 17px 17px; }
   .scrapbook { grid-template-columns: 1fr; gap: 40px; padding: 20px 16px 110px; }
