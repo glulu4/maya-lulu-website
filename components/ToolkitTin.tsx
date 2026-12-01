@@ -1,3 +1,4 @@
+import { siApple } from "simple-icons";
 import AppIcon, { type AppId } from "@/components/AppIcon";
 
 // An open mint tin: app icons in the lid, desk essentials in the base.
@@ -13,7 +14,7 @@ function BaseItems() {
           <stop offset=".68" stopColor="#a16e45" />
           <stop offset="1" stopColor="#795033" />
         </linearGradient>
-        <linearGradient id="toolkit-laptop" x2="1" y2="1">
+        <linearGradient id="toolkit-ipad" x2="1" y2="1">
           <stop stopColor="#f5f5ec" />
           <stop offset="1" stopColor="#d7dcd4" />
         </linearGradient>
@@ -27,17 +28,17 @@ function BaseItems() {
         </filter>
       </defs>
 
-      {/* Cream notebook under the closed silver laptop */}
+      {/* Cream notebook under the silver iPad mini */}
       <g transform="rotate(-7 57 108)" filter="url(#toolkit-item-shadow)">
         <rect x="12" y="40" width="86" height="117" rx="3" fill="#e0ded4" />
         <rect x="12" y="38" width="85" height="115" rx="3" fill="#faf8ef" />
         <path d="M28 86H66 M28 99H68 M28 112H68 M28 125H69 M28 138H68" stroke="#e6e4db" />
       </g>
-      <g transform="rotate(-8 105 93)" filter="url(#toolkit-item-shadow)">
+      <g transform="translate(9 17) rotate(-8 105 93) scale(.81)" filter="url(#toolkit-item-shadow)">
         <rect x="50" y="29" width="115" height="123" rx="5" fill="#b8bfb8" />
-        <rect x="49" y="26" width="115" height="122" rx="4" fill="url(#toolkit-laptop)" stroke="#e9ece3" />
+        <rect x="49" y="26" width="115" height="122" rx="4" fill="url(#toolkit-ipad)" stroke="#e9ece3" />
         <circle cx="56" cy="33" r="2.6" fill="#333633" />
-        <path d="M106 86c-2-3-5-1-5 2s2 6 4 6c1 0 1-1 2-1s2 1 3 0c1-1 2-3 2-4-3-1-3-4-1-5-2-1-3 1-5 2zm1-1c0-2 1-4 3-4 0 2-1 3-3 4z" fill="#373b37" />
+        <path d={siApple.path} transform="translate(99 78) scale(.58)" fill="#373b37" />
         <path d="M54 144H159" stroke="#fff" strokeOpacity=".65" />
       </g>
 
@@ -48,21 +49,38 @@ function BaseItems() {
         <path d="m27 148 1.5 4 1.5-4" fill="#494846" />
       </g>
 
-      {/* Coiled white wired earbuds */}
-      <g fill="none" stroke="#eeeae1" strokeWidth="1.35" filter="url(#toolkit-item-shadow)">
-        <path d="M204 19c15 7 22 21 14 30-9 10-38 2-41-10-5-16 24-19 38-5 14 13 5 27-12 30-18 3-38-10-38-23 0-17 30-19 46-4 16 16 4 33-14 33-17 0-33-12-32-23 1-16 24-13 40-4 14 8 20 22 15 38" />
-        <path d="M222 31c13 11 17 26 6 35-11 8-29 7-36 14" />
-        <path d="m203 19-6-6m25 18-6-7" stroke="#fbf9f1" strokeWidth="4" strokeLinecap="round" />
+      {/* Coiled cable with two earpieces and a phone plug */}
+      <g filter="url(#toolkit-item-shadow)">
+        <g fill="none" stroke="#eeeae1" strokeWidth="1.35" strokeLinecap="round">
+          <path d="M190 84c-10-13-34-17-34-31 0-18 34-17 47-4 13 13 5 28-9 29-19 1-39-15-31-26 8-10 32-3 42 10 8 12-5 21-21 19-13-2-24-13-19-20 7-9 32 2 40 14 5 7 1 15-7 19" />
+          <path d="M190 84c17-2 24-13 18-25-7-12-21-15-27-33m9 58c26-5 38-25 19-49" />
+        </g>
+        <g transform="translate(179 22) rotate(-35)">
+          <rect x="-2" y="0" width="4" height="11" rx="2" fill="#f6f4ec" />
+          <ellipse cx="-2" cy="0" rx="4" ry="3" fill="#fffdf5" />
+          <ellipse cx="-4" cy="0" rx="1.1" ry="1.45" fill="#777873" />
+        </g>
+        <g transform="translate(207 31) rotate(-48)">
+          <rect x="-2" y="0" width="4" height="10" rx="2" fill="#f6f4ec" />
+          <ellipse cx="2" cy="0" rx="4" ry="3" fill="#fffdf5" />
+          <ellipse cx="4" cy="0" rx="1.1" ry="1.45" fill="#777873" />
+        </g>
+        <g transform="translate(198 94) rotate(45)">
+          <rect x="-2.4" width="4.8" height="8" rx="1.2" fill="#f6f4ec" />
+          <rect x="-1.2" y="8" width="2.4" height="6.5" rx="1" fill="#b0afaa" />
+          <path d="M-1.1 10h2.2m-2.2 2h2.2" stroke="#5e5e59" strokeWidth=".6" />
+        </g>
       </g>
 
-      {/* Iced coffee in the reference's clear cup and straw */}
-      <g transform="rotate(5 247 83)" filter="url(#toolkit-item-shadow)">
-        <path d="M228 53h42l-5 53q-1 8-8 9h-16q-7-1-8-8z" fill="#f7f6ef" fillOpacity=".6" />
-        <path d="M230 63h38l-5 43q-1 6-7 7h-14q-6-1-7-7z" fill="url(#toolkit-coffee)" />
-        <path d="M235 70l6-2 4 5-5 5zm16-1 7-2 4 6-7 4zm-8 12 7-2 4 6-7 4z" fill="#f8e9d1" fillOpacity=".63" />
-        <path d="m253 34-3 46" stroke="#f9f6ed" strokeWidth="2.7" strokeLinecap="round" />
-        <ellipse cx="249" cy="54" rx="21" ry="3" fill="#fff" fillOpacity=".56" stroke="#f4f0e7" />
-        <path d="M232 59l5 46" stroke="#fff" strokeOpacity=".42" strokeWidth="1.5" />
+      {/* Short clear takeaway cup with a nearly flat lid */}
+      <g transform="rotate(5 248 82)" filter="url(#toolkit-item-shadow)">
+        <path d="M226 56h45l-6 49q-1 6-8 8h-17q-7-1-8-8z" fill="#f8f5e9" fillOpacity=".55" stroke="#f0ede3" strokeWidth=".8" />
+        <path d="M228 62q22-5 41 0l-5 42q-1 6-7 7h-17q-6-1-7-7z" fill="url(#toolkit-coffee)" />
+        <path d="M230 68q7-8 15-3t13 0l9 1-1 8q-8-2-14 2t-20-1z" fill="#ead8bb" fillOpacity=".46" />
+        <path d="M231 77q6-6 11-3t4 9q-7 5-13 1m17-7q6-6 14-1l-1 8q-9 3-14-1" fill="#835b3c" fillOpacity=".27" />
+        <path d="m254 36-6 25" stroke="#fbfaf3" strokeWidth="2.3" strokeLinecap="round" />
+        <ellipse cx="248.5" cy="56" rx="22.5" ry="2.4" fill="#f8f5e9" fillOpacity=".64" stroke="#faf8ef" strokeWidth=".9" />
+        <path d="M230 60l5 43m31-41-4 39" stroke="#fff" strokeOpacity=".38" strokeWidth="1.2" />
       </g>
 
       {/* Dark wire glasses across the front-right edge */}
