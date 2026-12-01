@@ -235,7 +235,6 @@ section { scroll-margin-top: 60px; }
   padding: 5px clamp(5px, 4vw, 24px);
 }
 .app-grid .app { grid-column: span 2; }
-.app-grid .app:nth-child(5) { grid-column: 2 / span 2; }
 .app { width: min(100%, clamp(32px, 11vw, 64px)); aspect-ratio: 1; border-radius: 24%; display: grid; place-items: center; box-shadow: 0 3px 7px rgba(0, 0, 0, .28), inset 0 0 0 1px rgba(0, 0, 0, .06); transition: transform .3s; }
 .app:hover { transform: translateY(-4px) rotate(-4deg); }
 .app svg { width: 56%; height: 56%; }

@@ -42,7 +42,7 @@ export const about = {
 
 // Apps shown in the lid of the toolkit tin (ids match components/AppIcon.tsx)
 export const toolkit = {
-  apps: ["tiktok", "instagram", "canva", "capcut", "adobe", "hootsuite", "office"] as const,
+  apps: ["tiktok", "instagram", "canva", "capcut", "adobe", "hootsuite", "office", "claude"] as const,
 };
 
 export const workContent = {

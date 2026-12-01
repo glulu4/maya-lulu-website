@@ -1,8 +1,8 @@
-import { siHootsuite, siInstagram, siTiktok } from "simple-icons";
+import { siClaude, siHootsuite, siInstagram, siTiktok } from "simple-icons";
 
 // App tiles for the toolkit tin.
 
-export type AppId = "tiktok" | "instagram" | "canva" | "capcut" | "adobe" | "hootsuite" | "office";
+export type AppId = "tiktok" | "instagram" | "canva" | "capcut" | "adobe" | "hootsuite" | "office" | "claude";
 
 const LABELS: Record<AppId, string> = {
   tiktok: "TikTok",
@@ -12,6 +12,7 @@ const LABELS: Record<AppId, string> = {
   adobe: "Adobe",
   hootsuite: "Hootsuite",
   office: "Microsoft Office",
+  claude: "Claude",
 };
 
 function Glyph({ path, color }: { path: string; color: string }) {
@@ -53,6 +54,8 @@ function artwork(id: AppId) {
       };
     case "hootsuite":
       return { tile: "#fff", glyph: <Glyph path={siHootsuite.path} color="#161616" /> };
+    case "claude":
+      return { tile: "#d97757", glyph: <Glyph path={siClaude.path} color="#fff8ef" /> };
     case "office":
       return {
         tile: "#fff5ed",
