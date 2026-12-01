@@ -92,11 +92,17 @@ export default function Home() {
             <p>{workContent.copy}</p>
           </div>
           <div className="phones">
-            {workContent.reels.map((src, i) => (
-              <div key={src} className="phone" data-reveal style={{ transitionDelay: `${i * 120}ms` }}>
+            {[...workContent.reels, null].map((src, i) => (
+              <div key={src ?? "next-reel"} className="phone" data-reveal style={{ transitionDelay: `${i * 120}ms` }}>
                 <span className="notch" />
-                <Image src={src} alt={`Reel ${i + 1}`} width={360} height={640} />
-                <span className="play" aria-hidden="true">▶</span>
+                {src ? (
+                  <>
+                    <Image src={src} alt={`Reel ${i + 1}`} width={360} height={640} />
+                    <span className="play" aria-hidden="true">▶</span>
+                  </>
+                ) : (
+                  <div className="phone-placeholder">Coming soon</div>
+                )}
                 <span className="phone-bar" aria-hidden="true"><i /><i /><b /><i /><i /></span>
               </div>
             ))}
