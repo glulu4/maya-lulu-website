@@ -80,7 +80,7 @@ export default function Home() {
         <section id="toolkit" className="band toolkit">
           <Dots />
           <h2 className="band-title" data-reveal>
-            <span className="kicker">My</span> <span className="pill">Design</span> <span className="kicker">toolkit</span>
+            <span className="kicker">My</span> <span className="pill">Marketing</span> <span className="kicker">Toolkit</span>
           </h2>
           <ToolkitTin apps={toolkit.apps} />
         </section>
