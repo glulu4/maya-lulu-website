@@ -271,7 +271,8 @@ section { scroll-margin-top: 60px; }
 .phone { position: relative; width: 100%; aspect-ratio: 9 / 19; background: #111; border-radius: 32px; padding: 9px; box-shadow: var(--shadow); }
 .phone:nth-child(even) { margin-top: 56px; }
 .phone-placeholder { display: grid; place-items: center; width: 100%; height: 100%; border-radius: inherit; background: var(--cream); color: var(--ink); font-family: var(--serif); }
-.phone img { width: 100%; height: 100%; border-radius: 24px; }
+.phone video { display: block; object-fit: contain; }
+.phone img, .phone video { width: 100%; height: 100%; border-radius: 24px; }
 .notch { position: absolute; top: 17px; left: 50%; width: 32%; height: 14px; translate: -50% 0; background: #111; border-radius: 10px; z-index: 2; }
 .play { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 1.8rem; text-shadow: 0 2px 12px rgba(0, 0, 0, .4); opacity: .9; pointer-events: none; }
 .phone-bar { position: absolute; left: 9px; right: 9px; bottom: 9px; height: 36px; border-radius: 0 0 24px 24px; background: rgba(0, 0, 0, .78); display: flex; justify-content: space-around; align-items: center; }
@@ -456,7 +457,7 @@ section { scroll-margin-top: 60px; }
     .phones { grid-template-columns: repeat(2, minmax(0, 220px)); }
   }
   .phone { border-radius: 22px; padding: 6px; }
-  .phone img { border-radius: 17px; }
+  .phone img, .phone video { border-radius: 17px; }
   .phone:nth-child(even) { margin-top: 32px; }
   .phone-bar { left: 6px; right: 6px; bottom: 6px; height: 26px; border-radius: 0 0 17px 17px; }
   .scrapbook { grid-template-columns: 1fr; gap: 40px; padding: 20px 16px 110px; }

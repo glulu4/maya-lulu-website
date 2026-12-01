@@ -95,7 +95,9 @@ export default function Home() {
             {[...workContent.reels, null].map((src, i) => (
               <div key={src ?? "next-reel"} className="phone" data-reveal style={{ transitionDelay: `${i * 120}ms` }}>
                 <span className="notch" />
-                {src ? (
+                {i === 0 ? (
+                  <video src="/open-your.mp4" aria-label="Open Your campaign video" autoPlay muted loop playsInline />
+                ) : src ? (
                   <>
                     <Image src={src} alt={`Reel ${i + 1}`} width={360} height={640} />
                     <span className="play" aria-hidden="true">▶</span>
