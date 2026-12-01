@@ -46,7 +46,7 @@ export const toolkit = {
 };
 
 export const workContent = {
-  copy: "As Social Media Manager and Lead Event Coordinator, I filmed, edited and shared content to highlight our clients' special moments and promote the brand's unique experiences.",
+  copy: "As a Content Marketing Intern at Ardent Credit Union, I filmed and edited videos, designed graphics, and shared content on social media. I enjoyed finding ways to bring social media trends into our content while keeping it true to Ardent’s voice.",
   reels: [
     unsplash("1469334031218-e382a71b716b", 500),
     unsplash("1515372039744-b8f02a3ae446", 500),
