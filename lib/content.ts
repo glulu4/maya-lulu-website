@@ -63,6 +63,7 @@ export const scrapbook = {
     { src: "/campus-14.jpg", title: "DUREC Co-op Panel" },
     { src: "/campus-15.jpg", title: "From Rent to Mortgage" },
     { src: "/campus-16.jpg", title: "Girls Group · Hair Clip and Mezuzah Bedazzling" },
+    { src: "/chabad-shabbat.jpg", title: "Girls Shabbat" },
   ],
 };
 

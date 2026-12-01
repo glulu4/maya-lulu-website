@@ -121,7 +121,7 @@ export default function Home() {
             <DropCap text="Campus scrapbook" />
             <p>{scrapbook.copy}</p>
           </div>
-          <div className="laptop" data-reveal>
+          <div className="campus-monitor" data-reveal>
             <div className="screen">
               <div className="campus-board">
                 <div className="campus-carousel">
@@ -132,9 +132,12 @@ export default function Home() {
                     <Image src={src} alt={title} width={720} height={900} />
                   </a>
                 ))}
+                <div className="campus-flyer campus-video">
+                  <video src="/chabad-sukkah.mp4" aria-label="Chabad sukkah-building reel" muted playsInline controls preload="metadata" />
+                </div>
               </div>
             </div>
-            <div className="base" />
+            <div className="monitor-stand" aria-hidden="true" />
           </div>
         </section>
 

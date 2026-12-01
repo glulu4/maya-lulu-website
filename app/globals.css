@@ -311,12 +311,28 @@ section { scroll-margin-top: 60px; }
 .scrapbook { display: grid; gap: clamp(28px, 5vw, 56px); max-width: 1200px; margin: 0 auto; padding: 40px 28px 130px; }
 .scrapbook .scrap-left { text-align: center; }
 .scrapbook .scrap-left p { max-width: 60ch; margin-inline: auto; }
-.scrapbook .laptop { width: min(1060px, 100%); margin-inline: auto; }
-.laptop .screen { position: relative; padding: clamp(7px, 1.4vw, 16px); border-radius: 20px 20px 0 0; background: #202125; box-shadow: var(--shadow); }
-.laptop .base { height: clamp(8px, 1.2vw, 15px); background: linear-gradient(#d6d6d6, #9d9d9d); border-radius: 0 0 22px 22px; margin-inline: clamp(-22px, -1.8vw, -8px); }
+.campus-monitor { width: min(1060px, 100%); margin-inline: auto; }
+.campus-monitor .screen {
+  position: relative;
+  padding: clamp(8px, 1.4vw, 16px);
+  border-bottom: clamp(17px, 3vw, 36px) solid #2c2d30;
+  border-radius: 16px;
+  background: #202125;
+  box-shadow: var(--shadow);
+}
+.monitor-stand { position: relative; height: clamp(46px, 8vw, 92px); }
+.monitor-stand::before, .monitor-stand::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  background: linear-gradient(110deg, #8b8d90, #d1d1d1 56%, #a4a5a7);
+}
+.monitor-stand::before { inset-block: 0 10px; width: 11%; clip-path: polygon(18% 0, 82% 0, 100% 100%, 0 100%); }
+.monitor-stand::after { bottom: 0; width: 27%; height: 12px; border-radius: 50% 50% 5px 5px; box-shadow: 0 5px 10px #25252838; }
 .campus-board {
   display: grid;
-  grid-template-columns: 1fr 1.08fr 1fr 1fr;
+  grid-template-columns: 1fr 1.16fr 1fr 1fr 1fr;
   align-items: center;
   gap: clamp(12px, 2.8vw, 35px);
   padding: clamp(13px, 3vw, 40px);
@@ -330,7 +346,18 @@ section { scroll-margin-top: 60px; }
 .campus-flyer { display: block; min-width: 0; background: #fff9ef; padding: 4px; box-shadow: 0 5px 12px #35221338; transform: rotate(var(--tilt, -3deg)); }
 .campus-flyer:nth-child(3n) { --tilt: 4deg; }
 .campus-flyer:nth-child(4n) { --tilt: 2deg; }
-.campus-flyer img { display: block; width: 100%; height: auto; }
+.campus-flyer img, .campus-video video { display: block; width: 100%; height: auto; }
+.campus-video video { aspect-ratio: 4 / 5; object-fit: contain; background: #252529; }
+.campus-flyer[href="/campus-14.jpg"]::after {
+  content: "";
+  position: absolute;
+  top: calc(4px + (100% - 8px) * .013);
+  right: 4px;
+  width: calc((100% - 8px) * .054);
+  height: calc((100% - 8px) * .044);
+  background: #174787;
+  pointer-events: none;
+}
 .campus-flyer:hover, .campus-flyer:focus-visible { position: relative; z-index: 1; transform: rotate(0); }
 @media (max-width: 680px) {
   .campus-board { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
