@@ -118,7 +118,7 @@ export default function Home() {
         {/* ============ DIGITAL SCRAPBOOK ============ */}
         <section className="scrapbook">
           <div className="scrap-left" data-reveal>
-            <DropCap text="Digital scrapbook" />
+            <DropCap text="Campus scrapbook" />
             <p>{scrapbook.copy}</p>
             <div className="laptop">
               <div className="screen">
