@@ -46,7 +46,7 @@ export const toolkit = {
 };
 
 export const workContent = {
-  copy: "As a Content Marketing Intern at Ardent Credit Union, I filmed and edited videos, designed graphics, and shared content on social media. I enjoyed finding ways to bring social media trends into our content while keeping it true to Ardent’s voice.",
+  copy: "As a Content Marketing Intern at Ardent Credit Union, I film and edit videos, design graphics, and share content on social media. I enjoy finding ways to bring social media trends into our content while keeping it true to Ardent’s voice.",
   reels: [
     unsplash("1469334031218-e382a71b716b", 500),
     unsplash("1515372039744-b8f02a3ae446", 500),
