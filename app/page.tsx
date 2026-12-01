@@ -115,30 +115,26 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ============ DIGITAL SCRAPBOOK ============ */}
-        <section className="scrapbook">
+        {/* ============ CAMPUS SCRAPBOOK ============ */}
+        <section id="campus" className="scrapbook">
           <div className="scrap-left" data-reveal>
             <DropCap text="Campus scrapbook" />
             <p>{scrapbook.copy}</p>
-            <div className="laptop">
-              <div className="screen">
-                <Image src={scrapbook.video} alt="Travel montage" width={800} height={500} />
-                <span className="play" aria-hidden="true">▶</span>
-              </div>
-              <div className="base" />
-            </div>
           </div>
-          <div className="scrap-right" data-reveal>
-            {scrapbook.photos.map((src, i) => (
-              <Image key={src} className={`scrap-photo s${i + 1}`} src={src} alt="" width={360} height={460} />
-            ))}
-            <div className="browser">
-              <div className="browser-bar"><i /><i /><i /></div>
-              <div className="browser-body">
-                <Image src={scrapbook.window.image} alt="" width={600} height={300} />
-                <span>{scrapbook.window.title}</span>
+          <div className="laptop" data-reveal>
+            <div className="screen">
+              <div className="campus-board">
+                <div className="campus-carousel">
+                  <HomebuyerSlideshow label="Meet the Board · Drexel Real Estate Club" sourcePrefix="/campus-" slideCount={11} />
+                </div>
+                {scrapbook.flyers.map(({ src, title }) => (
+                  <a key={src} className="campus-flyer" href={src} target="_blank" rel="noreferrer" aria-label={`View ${title} flyer full size`}>
+                    <Image src={src} alt={title} width={720} height={900} />
+                  </a>
+                ))}
               </div>
             </div>
+            <div className="base" />
           </div>
         </section>
 

@@ -3,9 +3,17 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
-const slideCount = 8;
+type SlideshowProps = {
+  label?: string;
+  sourcePrefix?: string;
+  slideCount?: number;
+};
 
-export default function HomebuyerSlideshow() {
+export default function HomebuyerSlideshow({
+  label = "Ardent first-time homebuyer carousel",
+  sourcePrefix = "/homebuyer-slide-",
+  slideCount = 8,
+}: SlideshowProps) {
   const track = useRef<HTMLDivElement>(null);
   const [current, setCurrent] = useState(0);
   const [playing, setPlaying] = useState(true);
@@ -23,7 +31,7 @@ export default function HomebuyerSlideshow() {
     if (!visible || !playing || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const timeout = window.setTimeout(() => moveTo((current + 1) % slideCount), 4000);
     return () => window.clearTimeout(timeout);
-  }, [current, playing, visible]);
+  }, [current, playing, visible, slideCount]);
 
   function moveTo(index: number) {
     const element = track.current;
@@ -38,7 +46,7 @@ export default function HomebuyerSlideshow() {
   }
 
   return (
-    <div className="phone-slideshow" role="region" aria-label="Ardent first-time homebuyer carousel">
+    <div className="phone-slideshow" role="region" aria-label={label}>
       <div
         className="phone-slides"
         ref={track}
@@ -50,7 +58,7 @@ export default function HomebuyerSlideshow() {
         }}
       >
         {Array.from({ length: slideCount }, (_, index) => (
-          <Image key={index} src={`/homebuyer-slide-${index + 1}.jpg`} alt={`Homebuyer carousel, slide ${index + 1} of ${slideCount}`} width={720} height={900} />
+          <Image key={index} src={`${sourcePrefix}${index + 1}.jpg`} alt={`${label}, slide ${index + 1} of ${slideCount}`} width={720} height={900} />
         ))}
       </div>
       <div className="phone-slideshow-controls">
