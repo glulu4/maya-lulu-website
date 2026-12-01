@@ -55,7 +55,7 @@ export const workContent = {
 };
 
 export const scrapbook = {
-  copy: "Beyond my professional work, I create and edit personal video montages that highlight travel and lifestyle moments. This serves as a creative outlet to capture and share experiences through my visual style.",
+  copy: "I create social media content for the Drexel Real Estate Club and Chabad Serving Drexel. From designing flyers for upcoming events to editing and posting recaps, I give each piece a look that fits the organization and helps students see what’s happening on campus.",
   video: unsplash("1509631179647-0177331693ae", 1000),
   photos: [unsplash("1441984904996-e0b6ba687e04", 500), unsplash("1490481651871-ab68de25d43d", 500)],
   window: { image: unsplash("1445205170230-053b83016050", 700), title: "girls night out" },
