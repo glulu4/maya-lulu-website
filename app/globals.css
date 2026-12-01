@@ -104,8 +104,8 @@ section { scroll-margin-top: 60px; }
 
 /* ---------- ABOUT ---------- */
 .about {
-  display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 340px);
-  justify-content: space-between; gap: clamp(48px, 9vw, 126px); align-items: center;
+  display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 340px);
+  justify-content: space-between; gap: clamp(48px, 6vw, 96px); align-items: center;
   max-width: 1080px; margin: 0 auto; padding: 88px 48px 100px;
 }
 .polaroid-stack { position: relative; isolation: isolate; width: 100%; aspect-ratio: 1 / 1.15; }
@@ -404,7 +404,10 @@ section { scroll-margin-top: 60px; }
   .nav li a { font-size: .8rem; letter-spacing: .1em; }
   .hero { min-height: 70svh; padding: 90px 8px 80px; }
   .doily { width: 112%; margin: 0 -6%; }
-  .about { gap: clamp(20px, 5vw, 54px); padding: 65px clamp(14px, 5vw, 48px) 76px; }
+  .about {
+    grid-template-columns: minmax(0, 400px) minmax(0, 340px);
+    gap: clamp(20px, 5vw, 54px); padding: 65px clamp(14px, 5vw, 48px) 76px;
+  }
   .band { padding: 90px 16px 110px; }
   .pill { font-size: 2.2rem; padding: 0 22px; }
   .kicker { font-size: 1.3rem; }
