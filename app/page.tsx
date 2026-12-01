@@ -104,7 +104,7 @@ export default function Home() {
                   <Image className="phone-graphic" src="/gold-star-behavior.jpg" alt="Gold Star Behavior, Ardent edition. Six habits for saving money and building credit." width={1080} height={1350} />
                 ) : i === 2 ? (
                   <div className="phone-media phone-media-refinance">
-                    <Image className="phone-cover" src="/refinance-cover-trimmed.png" alt="Ask an Ardent Expert. Why refinance a car loan?" width={216} height={380} />
+                    <video src="/ardent-expert-intro.mp4" aria-label="Ask an Ardent Expert refinance video opening" autoPlay muted loop playsInline />
                   </div>
                 ) : (
                   <HomebuyerSlideshow />
